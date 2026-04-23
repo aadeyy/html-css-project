@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Shekar.Co</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* LOGO SECTION */
+        .logo-container {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #fff;
+        }
+
+        .logo-container img {
+            height: 50px;
+            width: auto;
+        }
+
+        /* NAVIGATION BAR */
+        .navbar {
+            background-color: #0081C5; /* The specific blue from your image */
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        .navbar ul li {
+            margin: 0 25px;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+
+        .navbar ul li a:hover {
+            opacity: 0.8;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            height: 80vh;
+            /* Using a placeholder image - Replace with your actual file */
+            background: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=2070') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Dark overlay for text readability */
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.4); 
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            font-weight: 700;
+            text-transform: uppercase;
+            max-width: 900px;
+        }
+
+        /* REGISTER BUTTON */
+        .btn-register {
+            background-color: white;
+            color: #0081C5;
+            padding: 14px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-register:hover {
+            transform: translateY(-2px);
+            background-color: #f8f8f8;
+        }
+
+        /* Responsive tweak */
+        @media (max-width: 768px) {
+            .navbar ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            .navbar ul li {
+                margin: 5px 0;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-container">
+        <img src="WhatsApp img.jpeg" alt="Logo">
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Employees</a></li>
+            <li><a href="#">Sponsors</a></li>
+            <li><a href="#">Booking</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay">
+            <h1>Shekar.CO Human Resources</h1>
+            <a href="#" class="btn-register">Register Now</a>
+        </div>
+    </header>
+
+</body>
+</html>

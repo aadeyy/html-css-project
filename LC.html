@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyota Land Cruiser LC300</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("lc300_hero.jpg") no-repeat center center/cover;
+            color: white;
+        }
+
+        .hero button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            border: none;
+            background: #eb0a1e; 
+            color: #fff;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Content */
+        .content {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .ma {
+            display: block;
+            margin: 20px auto;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Table Styling */
+        .variant-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: #fff;
+        }
+
+        .variant-table th, .variant-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .variant-table th {
+            background-color: #333;
+            color: white;
+        }
+
+        .variant-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* Buy Now Button Section */
+        .purchase-section {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .buy-now-btn {
+            display: inline-block;
+            background-color: #000;
+            color: #fff;
+            padding: 20px 40px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+            border: 2px solid #000;
+        }
+
+        .buy-now-btn:hover {
+            background-color: #eb0a1e;
+            border-color: #eb0a1e;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Land Cruiser Elite</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Specs</a>
+            <a href="#">Inventory</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>The King of All Terrains: LC300</h2>
+            <p>Unmatched reliability and brute force, now in a refined V6 avatar.</p>
+            <button>Configure Yours</button>
+        </section>
+
+        <img class="ma" src="mattaki-image1.jpg" alt="Toyota Land Cruiser 300">
+
+        <section class="content">
+            <h2>About the Land Cruiser LC300</h2>
+            <p>The Toyota Land Cruiser 300 is the pinnacle of SUV engineering. Built on the TNGA-F platform, it features a 3.3L Twin-Turbo V6 diesel engine producing 304 bhp and 700 Nm of torque.</p>
+
+            <h3>Variants & Pricing (India 2026)</h3>
+            <table class="variant-table">
+                <thead>
+                    <tr>
+                        <th>Variant</th>
+                        <th>Ex-Showroom Price</th>
+                        <th>Available Colors</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><b>LC300 ZX</b> (Luxury)</td>
+                        <td>₹2.18 Crore</td>
+                        <td>Precious White Pearl, Super White, Dark Blue Mica, Attitude Black, Dark Red Mica</td>
+                    </tr>
+                    <tr>
+                        <td><b>LC300 GR-S</b> (Sport)</td>
+                        <td>₹2.25 Crore</td>
+                        <td>Precious White Pearl, Attitude Black, Super White</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="purchase-section">
+                <p style="margin-bottom: 15px; font-style: italic;">Ready to dominate the road?</p>
+                <a href="src.html" class="buy-now-btn">BUY NOW</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Toyota Enthusiast Portal</p>
+    </footer>
+
+</body>
+</html>
